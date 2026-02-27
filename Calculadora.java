@@ -8,5 +8,6 @@ public class Calculadora {
         System.out.println("Suma: " + (a + b)); //funcion Suma//
         System.out.println("Resta: " + (a - b)); //funcion Resta//
 
-    }
+    } 
+    
 }
