@@ -6,6 +6,7 @@ public class Calculadora {
         int b = 5;
 
         System.out.println("Suma: " + (a + b)); //funcion Suma//
+        System.out.println("Resta: " + (a - b)); //funcion Resta//
 
     }
 }
